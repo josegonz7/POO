@@ -1,0 +1,16 @@
+{
+    "nombre": "yupi",
+    "num_empleados": "67",
+    "convenios": {
+        "fecha_inicio": "14-12-2000",
+        "fecha_fin": "15-12-2000",
+        "alumnos": {
+            "nombre": "Paco",
+            "apellidos": "Lopez",
+            "fecha_nac": "2000",
+            "email": "fadfsdfdsfsd@gmail.com",
+            "nota_final": 10
+        },
+        "num_horas": 12
+    }
+}
